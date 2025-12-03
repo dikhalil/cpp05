@@ -33,7 +33,6 @@ class AForm
         AForm &operator=(const AForm &other);
         virtual ~AForm();
         std::string const &getName() const;
-        int getGrade() const;
         bool getSigned() const;
         int getGradeToSign() const;
         int getGradeToExec() const;

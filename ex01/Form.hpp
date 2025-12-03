@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 14:27:53 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/14 17:29:31 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 14:53:08 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,6 @@ class Form
         Form &operator=(const Form &other);
         ~Form(void);
         std::string const &getName() const;
-        int getGrade() const;
         bool getSigned() const;
         int getGradeToSign() const;
         int getGradeToExec() const;

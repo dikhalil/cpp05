@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 20:38:18 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/14 21:58:59 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 15:21:28 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,7 +70,6 @@ AForm *Intern::makeForm(std::string formName, std::string target)
     }
     std::cout << "Error: Form \"" << formName << "\" does not exist!" << std::endl;
     return (NULL);    
-    
 }
 
 std::ostream& operator<<(std::ostream& cout, const Intern& intern)

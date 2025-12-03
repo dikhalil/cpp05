@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 14:29:12 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/14 20:37:47 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 15:11:11 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,6 @@ int main()
         boss.signForm(pardon);
         boss.executeForm(pardon);
         std::cout << "\n------------------------\n";
-
     }
     catch (std::exception &e)
     {

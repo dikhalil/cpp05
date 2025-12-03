@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 18:11:02 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/14 19:38:35 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 15:19:19 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,6 @@ class RobotomyRequestForm : public AForm
     private:
         const std::string _target;
         RobotomyRequestForm();
-    protected:
         void action() const;
     public:
         RobotomyRequestForm(const std::string &target);

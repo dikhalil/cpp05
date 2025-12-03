@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 18:10:17 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/14 19:40:26 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 15:19:28 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ class ShrubberyCreationForm : public AForm
     private:
         const std::string _target;
         ShrubberyCreationForm(); 
-    protected:
         void action() const; 
     public:
         ShrubberyCreationForm(const std::string &target);

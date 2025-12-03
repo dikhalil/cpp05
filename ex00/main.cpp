@@ -6,7 +6,7 @@
 /*   By: dikhalil <dikhalil@student.42amman.com>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 14:29:12 by dikhalil          #+#    #+#             */
-/*   Updated: 2025/11/14 16:33:55 by dikhalil         ###   ########.fr       */
+/*   Updated: 2025/12/03 14:49:33 by dikhalil         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ int main(void)
     try
     {
         Bureaucrat Leen("leen", 1);
+        std::cout << Leen << std::endl;
         Leen.decrementGrade();
         std::cout << Leen << std::endl;
     }
